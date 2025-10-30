@@ -1,0 +1,50 @@
+[
+  {
+    "correctIndex": 1,
+    "id": "1",
+    "options": [
+      "O(n)",
+      "O(log n)",
+      "O(n log n)",
+      "O(1)"
+    ],
+    "question": "What is the time complexity of binary search?",
+    "resource": "https://www.geeksforgeeks.org/binary-search/"
+  },
+  {
+    "correctIndex": 1,
+    "id": "2",
+    "options": [
+      "Queue",
+      "Stack",
+      "Linked List",
+      "Tree"
+    ],
+    "question": "Which data structure is used for implementing recursion?",
+    "resource": "https://www.geeksforgeeks.org/stack-data-structure/"
+  },
+  {
+    "correctIndex": 1,
+    "id": "3",
+    "options": [
+      "Stack",
+      "Queue",
+      "Recursion",
+      "Linked List"
+    ],
+    "question": "Which traversal technique is used in a Breadth First Search (BFS)?",
+    "resource": "https://www.geeksforgeeks.org/breadth-first-search-or-bfs-for-a-graph/"
+  },
+  {
+    "correctIndex": 2,
+    "id": "4",
+    "options": [
+      "O(n log n)",
+      "O(n)",
+      "O(n^2)",
+      "O(log n)"
+    ],
+    "question": "What is the worst-case time complexity of QuickSort?",
+    "resource": "https://www.geeksforgeeks.org/quick-sort/"
+  }
+]
